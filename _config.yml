@@ -25,12 +25,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Houlin Ren"
-  pronouns         : # example: "she/her"  
+  pronouns         : "he/him"  
   bio              : "Student at Shandong University"
   location         : "Jinan, Shandong"
   employer         : "Shandong University"
-  uri              : # URL
-  email            : "yLDeveloper@Outlook.com" 
+  uri              : "mail.sdu.edu.cn"
+  email            : "202500550450@mail.sdu.edu.cn" 
 
   # Academic websites
   academia         : # URL
